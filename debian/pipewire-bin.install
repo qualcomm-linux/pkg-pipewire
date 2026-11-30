@@ -27,6 +27,7 @@ usr/bin/pw-record
 usr/bin/pw-reserve
 usr/bin/pw-sysex
 usr/bin/pw-top
+usr/bin/pw-voiceui
 usr/bin/spa-*
 usr/share/alsa-card-profile
 usr/share/pipewire/client.conf
