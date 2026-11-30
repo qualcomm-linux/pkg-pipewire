@@ -1,8 +1,9 @@
-pipewire (1.6.9-2qli+staging1~) UNRELEASED; urgency=medium
+pipewire (1.6.9-2qli+staging1) forky; urgency=medium
 
+  [ Robie Basak ]
   * Unreleased changes
 
- -- Robie Basak <robie.basak@oss.qualcomm.com>  Tue, 29 Sep 2026 11:53:10 +0200
+ -- Debusine Action Bot <noreply@bot.invalid>  Mon, 30 Nov 2026 10:48:43 +0000
 
 pipewire (1.6.9-2) unstable; urgency=medium
 
