@@ -106,10 +106,12 @@ Copyright: 2016 Wim Taymans
            2019 Red Hat Inc.
 License: Expat
 
-Files: src/modules/module-protocol-pulse/modules/module-compress-offload-forwarder.c
-       src/modules/module-protocol-pulse/modules/module-compress-offload-forwarder.h
-       src/modules/module-protocol-pulse/modules/module-compress-offload-sink.c
+Files: src/modules/module-protocol-pulse/encoded-queue.c
+       src/modules/module-protocol-pulse/encoded-queue.h
        src/tools/pw-voiceui.c
+       test/test-aac-format.c
+       test/test-encoded-queue.c
+       test/test-pulse-encoded-format.c
 Copyright: Qualcomm Technologies, Inc. and/or its subsidiaries.
 License: BSD-3-Clause-Clear
 
